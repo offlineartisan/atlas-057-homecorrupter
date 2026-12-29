@@ -1,10 +1,16 @@
 # atlas-057-homecorrupter
 
-Sample-rate, bit-depth & playback-speed corrupter
+**Broken transport** · Warp the timing of a rolling audio buffer.
+
+![Atlas 057 Broken transport CLAP editor with Speed, Hold, Bits and Wobble controls](docs/screenshot.png)
+
+[More in Glitch and rhythm](https://github.com/offlineartisan/gedk-atlas#glitch-and-rhythm) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [igorski/homecorrupter](https://github.com/igorski/homecorrupter) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Sample-rate, bit-depth & playback-speed corrupter
 
 ## Download (Linux & macOS CLAP)
 
